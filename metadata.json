@@ -1,0 +1,6 @@
+{
+  "name": "Midnet Telecom",
+  "description": "Portal e site oficial da Midnet Telecom com planos de internet fibra óptica, ferramentas de acesso rápido (Central do Assinante, 2ª via, teste de velocidade, cobertura) e suporte integrado via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
